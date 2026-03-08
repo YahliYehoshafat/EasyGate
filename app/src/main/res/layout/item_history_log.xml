@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/btn5"
+    android:layout_marginStart="8dp"
+    android:layout_marginEnd="8dp"
+    android:layout_marginTop="4dp"
+    android:layout_marginBottom="4dp"
+    android:padding="16dp"
+    android:elevation="2dp"
+    android:minHeight="100dp">
+
+    <!-- User Name -->
+    <TextView
+        android:id="@+id/historyNameText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textAlignment="gravity"
+        android:autoSizeTextType="uniform"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginStart="0dp"
+        android:layout_marginTop="0dp"
+        android:layout_marginEnd="0dp"
+        android:ellipsize="end"
+        android:textDirection="rtl"
+        android:gravity="start"
+        android:maxLines="2"
+        android:text="שם משתמש"
+        android:textColor="#064268"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <!-- Date -->
+    <TextView
+        android:id="@+id/historyDateTimeText"
+        android:layout_width="253dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginStart="126dp"
+        android:layout_marginTop="30dp"
+        android:layout_marginEnd="0dp"
+        android:autoSizeTextType="uniform"
+        android:gravity="end"
+        android:text="31/12/2024"
+        android:textAlignment="gravity"
+        android:textColor="#064268"
+        android:textSize="18sp" />
+
+    <!-- Phone Number -->
+    <TextView
+        android:id="@+id/historyPhoneText"
+        android:layout_width="251dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginStart="128dp"
+        android:layout_marginTop="60dp"
+        android:layout_marginEnd="0dp"
+        android:autoSizeTextType="uniform"
+        android:gravity="end"
+        android:text="054-1234567"
+        android:textAlignment="gravity"
+        android:textColor="#064268"
+        android:textSize="18sp" />
+
+    <ImageView
+        android:id="@+id/open_type"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="0dp"
+        android:layout_marginTop="35dp"
+        android:scaleType="fitCenter" />
+
+</RelativeLayout>

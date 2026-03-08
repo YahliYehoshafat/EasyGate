@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    activity_update_gate_user.xml - SCROLLABLE VERSION
+    Works perfectly in both Portrait and Landscape
+-->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="24dp"
+        tools:context=".UpdateGateUserActivity">
+
+        <!-- Back Button -->
+        <Button
+            android:id="@+id/gateUserBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@null"
+            android:drawableLeft="@drawable/arrow"
+            android:text="Gate Users"
+            android:textColor="#0593ed"
+            android:textSize="18sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="16dp" />
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/updategateUserTxt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Update Gate User"
+            android:textColor="@color/black"
+            android:textSize="40sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/gateUserBtn"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="8dp" />
+
+        <!-- Name Input -->
+        <EditText
+            android:id="@+id/nameEt"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:minHeight="65dp"
+            android:background="@drawable/btn2"
+            android:inputType="text"
+            android:text="Name"
+            android:padding="20dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/updategateUserTxt"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginTop="16dp" />
+
+        <!-- Phone and User Type -->
+        <TextView
+            android:id="@+id/userTypeTxt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Phone: \nUser Type:"
+            android:textColor="@color/black"
+            android:textSize="20sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/nameEt"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="16dp" />
+
+        <!-- Remote Checkbox -->
+        <CheckBox
+            android:id="@+id/remoteBtn"
+            android:layout_width="185dp"
+            android:layout_height="48dp"
+            android:background="@drawable/btn6"
+            android:button="@drawable/checked_box_button"
+            android:paddingStart="40dp"
+            android:text="Remote"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/userTypeTxt"
+            android:layout_marginTop="8dp" />
+
+        <!-- BLE Checkbox -->
+        <CheckBox
+            android:id="@+id/BLEbtn"
+            android:layout_width="185dp"
+            android:layout_height="48dp"
+            android:background="@drawable/btn6"
+            android:button="@drawable/checked_box_button"
+            android:paddingStart="40dp"
+            android:text="BLE"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/remoteBtn"
+            android:layout_marginTop="8dp" />
+
+        <!-- 24/7 Checkbox -->
+        <CheckBox
+            android:id="@+id/twentyFourBtn"
+            android:layout_width="185dp"
+            android:layout_height="48dp"
+            android:background="@drawable/btn6"
+            android:button="@drawable/checked_box_button"
+            android:paddingStart="40dp"
+            android:text="24/7"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/BLEbtn"
+            android:layout_marginTop="8dp" />
+
+        <!-- Alerts Checkbox -->
+        <CheckBox
+            android:id="@+id/alertsBtn"
+            android:layout_width="185dp"
+            android:layout_height="48dp"
+            android:background="@drawable/btn6"
+            android:button="@drawable/checked_box_button"
+            android:paddingStart="40dp"
+            android:text="Alerts"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/twentyFourBtn"
+            android:layout_marginTop="8dp" />
+
+        <!-- Admin Checkbox -->
+        <CheckBox
+            android:id="@+id/adminBtn"
+            android:layout_width="185dp"
+            android:layout_height="48dp"
+            android:background="@drawable/btn6"
+            android:button="@drawable/checked_box_button"
+            android:paddingStart="40dp"
+            android:text="Admin"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/alertsBtn"
+            android:layout_marginTop="8dp" />
+
+        <!-- Update Button -->
+        <Button
+            android:id="@+id/updateGateUserBtn"
+            android:layout_width="233dp"
+            android:layout_height="48dp"
+            android:background="@drawable/btn3"
+            android:text="Update Gate User"
+            android:textColor="@color/white"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/adminBtn"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="24dp" />
+
+        <!-- Remove Button -->
+        <Button
+            android:id="@+id/removeBtn"
+            android:layout_width="233dp"
+            android:layout_height="48dp"
+            android:background="@drawable/btn4"
+            android:text="Remove User"
+            android:textColor="@color/white"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/updateGateUserBtn"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="16dp" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</ScrollView>

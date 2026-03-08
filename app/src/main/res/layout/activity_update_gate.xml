@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    activity_update_gate.xml - FLEXIBLE VERSION
+    Works perfectly in both Portrait and Landscape
+    NO fixed sizes! Uses wrap_content and match_parent
+-->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Back Button -->
+        <Button
+            android:id="@+id/backToMenuBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@null"
+            android:drawableLeft="@drawable/arrow"
+            android:text="My Gates"
+            android:textColor="#00AAD4"
+            android:textSize="18sp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/updateGateTxt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Update Gate"
+            android:textColor="@color/black"
+            android:textSize="40sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Gate ID -->
+        <TextView
+            android:id="@+id/gateIdTxt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Gate ID: "
+            android:textColor="@color/black"
+            android:textSize="34sp"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Name Input -->
+        <EditText
+            android:id="@+id/nameGateEt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/et_layout"
+            android:ems="10"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:paddingTop="16dp"
+            android:paddingBottom="16dp"
+            android:inputType="text"
+            android:singleLine="true"
+            android:hint="e.g 8"
+            android:minHeight="50dp"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Update Gate Button -->
+        <Button
+            android:id="@+id/updateGateBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minWidth="249dp"
+            android:background="@drawable/btn5"
+            android:backgroundTint="#A9A9A9"
+            android:text="Update Gate"
+            android:enabled="false"
+            android:textSize="22sp"
+            android:padding="16dp"
+            android:minHeight="64dp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Users Button -->
+        <Button
+            android:id="@+id/usersBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minWidth="249dp"
+            android:background="@drawable/btn3"
+            android:backgroundTint="#00AAD4"
+            android:text="Users"
+            android:textSize="22sp"
+            android:padding="16dp"
+            android:minHeight="64dp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- History Button -->
+        <Button
+            android:id="@+id/historyBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minWidth="249dp"
+            android:background="@drawable/btn3"
+            android:backgroundTint="#00AAD4"
+            android:text="History"
+            android:textSize="22sp"
+            android:padding="16dp"
+            android:minHeight="64dp" />
+
+    </LinearLayout>
+
+</ScrollView>
